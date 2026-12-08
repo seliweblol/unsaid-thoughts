@@ -45,11 +45,46 @@ footer{margin-top:55px;padding-top:18px;border-top:1px solid var(--line);text-al
 .menu-wrap{position:relative}.menu-button{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--rose2);font-size:25px;line-height:1}.menu-pop{position:absolute;right:0;top:46px;z-index:20;min-width:205px;padding:7px;background:#252229;border:1px solid var(--line);border-radius:13px;box-shadow:0 12px 30px #0008}.menu-pop button{display:block;width:100%;padding:11px 12px;text-align:left;background:transparent;border:0;border-radius:8px;color:var(--text);font:13px Arial,sans-serif}.menu-pop button:hover{background:#39323c}.feature-page{max-width:900px;margin:0 auto;padding:26px 18px 70px}.feature-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.back-link{border:0;background:transparent;color:var(--rose2);padding:8px 0;font:13px Arial,sans-serif}.feature-heading{padding:40px 0 25px}.feature-heading p{color:var(--muted);max-width:520px}.feature-title{font-size:clamp(42px,9vw,68px);font-weight:400;line-height:1;margin:12px 0;color:#d9c5d2;font-style:italic}.game-panel,.sky-panel{background:linear-gradient(145deg,#242229,#1d1c21);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 15px 45px #0003}.game-controls{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.game-controls label,.sky-toolbar label{margin:0 3px 0 0}.game-controls select{background:#302c34;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px}.game-status{text-align:center;color:var(--rose2);margin:25px 0 15px;font:14px Arial,sans-serif}.game-board{width:min(100%,360px);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.game-cell{aspect-ratio:1;border:1px solid #514653;border-radius:13px;background:#2b2730;color:#d7c2d0;font-size:clamp(36px,10vw,58px);font-family:Georgia,serif;display:grid;place-items:center}.game-cell:disabled{cursor:default;opacity:1}.game-cell.o{color:#a8b2cc}.game-cell.win{background:#443641;border-color:#b49ba8}.game-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}.sky-page{max-width:1040px}.sky-page .feature-title{color:#b9c4df}.sky-panel{background:linear-gradient(160deg,#101827,#111522 70%,#171927);border-color:#30394d}.sky-toolbar{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}.sky-toolbar input{max-width:250px;background:#1c2433;border-color:#39445a;color:#e3e9f7}.sky-canvas-wrap{position:relative;border:1px solid #30394d;border-radius:14px;overflow:hidden;background:#080d18;touch-action:pan-y}.sky-canvas-wrap canvas{display:block;width:100%;height:min(65vh,560px);min-height:340px;cursor:crosshair}.sky-overlay{position:absolute;bottom:10px;left:12px;color:#a5b2cc;font:11px Arial,sans-serif;pointer-events:none;text-shadow:0 1px 4px #000}.sky-legend{display:flex;gap:18px;flex-wrap:wrap;color:#aab5cc;font:11px Arial,sans-serif;margin:13px 0}.legend-dot{display:inline-block;width:6px;height:6px;background:#e4e9ff;border-radius:50%;margin-right:5px}.legend-line{display:inline-block;width:16px;border-top:1px solid #7f91b5;margin:0 5px 3px 0}.sky-info{min-height:42px;padding:12px;border:1px solid #30394d;border-radius:10px;color:#d5ddef;font:13px Arial,sans-serif}.sky-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.sky-actions .btn{color:#bdc8e1;border-color:#3c4861}.personal-maker{margin-top:15px;padding:15px;border:1px solid #3c4861;border-radius:12px}.personal-maker input{background:#1c2433;border-color:#39445a;color:#e3e9f7}.maker-note,.sky-disclaimer{color:#aab5cc;font:12px/1.6 Arial,sans-serif}.sky-disclaimer{margin:17px 0 0}.sky-page .eyebrow{color:#94a5c8}
 @media(max-width:600px){.feature-page{padding:20px 14px 55px}.game-panel,.sky-panel{padding:14px}.game-controls{align-items:stretch}.game-controls label{width:100%;margin-top:5px}.game-controls select{width:100%}.sky-toolbar>div{width:100%}.sky-toolbar input{max-width:none}.sky-canvas-wrap canvas{min-height:320px;height:55vh}}
 
+
+/* After Hours */
+.ah-page{max-width:1000px}
+.ah-hero{position:relative;overflow:hidden;border:1px solid #3b3448;border-radius:20px;padding:28px;background:radial-gradient(ellipse at 50% 0%,#45305f 0,transparent 58%),linear-gradient(145deg,#171326,#0d101b 75%);margin:26px 0 18px}
+.ah-kicker{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#c3a9e5}
+.ah-title{font-size:clamp(42px,9vw,72px);line-height:.98;font-style:italic;font-weight:400;margin:12px 0;color:#f0e6ff}
+.ah-sub{color:#b9adc9;max-width:560px}
+.ah-stars{position:absolute;inset:0;pointer-events:none;opacity:.75;background-image:radial-gradient(1px 1px at 12% 22%,#fff 98%,transparent),radial-gradient(2px 2px at 78% 18%,#d8c8ff 98%,transparent),radial-gradient(1px 1px at 60% 75%,#fff 98%,transparent),radial-gradient(1px 1px at 92% 64%,#fff 98%,transparent),radial-gradient(1px 1px at 30% 82%,#d8c8ff 98%,transparent)}
+.ah-content{position:relative;z-index:1}
+.ah-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.ah-card{background:linear-gradient(145deg,#252132,#191925);border:1px solid #3b3448;border-radius:17px;padding:18px}
+.ah-card h2{color:#d9c5f1}
+.ah-muted{color:#a99db9;font:12px/1.6 Arial,sans-serif}
+.ah-controls{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.ah-controls select{background:#292438;color:#eee5fa;border:1px solid #514565;border-radius:9px;padding:9px}
+.ah-btn{border:1px solid #625078;background:#30263e;color:#eee5fa;border-radius:999px;padding:10px 16px;font:13px Arial,sans-serif}
+.ah-btn.primary{background:#b49ba8;border-color:#b49ba8;color:#17131c;font-weight:bold}
+.ah-btn:disabled{opacity:.5}
+.ah-lanes{height:300px;max-width:460px;margin:14px auto 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:7px;position:relative;overflow:hidden;border:1px solid #4a4059;border-radius:12px;background:linear-gradient(#171525,#0e111c)}
+.ah-lane{position:relative;border-right:1px solid #312b3d;background:linear-gradient(180deg,#211c30aa,#161a27aa)}
+.ah-lane:last-child{border:0}
+.ah-note{position:absolute;left:13%;width:74%;height:13px;border-radius:8px;background:linear-gradient(90deg,#b9a2e8,#e8d9ff);box-shadow:0 0 13px #c4a5ff99}
+.ah-hitline{position:absolute;left:0;right:0;bottom:35px;border-top:2px solid #d0ac9e;box-shadow:0 0 10px #d0ac9e88}
+.ah-keys{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;max-width:460px;margin:0 auto}
+.ah-key{padding:12px 4px;border:1px solid #514565;background:#292438;color:#eee5fa;border-radius:9px;font:13px Arial,sans-serif}
+.ah-key:active{background:#806a9a}
+.ah-score{display:flex;justify-content:space-between;gap:10px;max-width:460px;margin:10px auto;color:#cdbde3;font:12px Arial,sans-serif}
+.ah-audio-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:13px 0;color:#e8dff2;font:13px Arial,sans-serif}
+.ah-audio-row input{max-width:150px;accent-color:#c4a5df}
+.ah-status{text-align:center;min-height:22px;color:#d0ac9e;font:13px Arial,sans-serif;margin:10px}
+.ah-sky{height:150px;border-radius:12px;border:1px solid #34415a;background:radial-gradient(ellipse at 50% 100%,#293451,#0b1020 70%);position:relative;overflow:hidden}
+.ah-sky span{position:absolute;width:3px;height:3px;border-radius:50%;background:#e9eaff;box-shadow:0 0 9px 2px #b8c8ff;animation:ahPulse 2.4s ease-in-out infinite alternate}
+@keyframes ahPulse{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.5)}}
+@media(max-width:700px){.ah-grid{grid-template-columns:1fr}.ah-hero{padding:22px}.ah-lanes{height:270px}}
+
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand">unsaid thoughts.</div><div class="menu-wrap"><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">⋮</button><div class="menu-pop hidden" id="menuPop"><button data-page="archive">The archive</button><button data-page="xoxo">XOXO · Tic-tac-toe</button><button data-page="sky">Constellation · Night sky</button></div></div></header>
+<header><div class="brand">unsaid thoughts.</div><div class="menu-wrap"><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">⋮</button><div class="menu-pop hidden" id="menuPop"><button data-page="archive">The archive</button><button data-page="xoxo">XOXO · Tic-tac-toe</button><button data-page="sky">Constellation · Night sky</button><button data-page="afterhours">After Hours · Rhythm arcade</button></div></div></header>
 <section class="hero">
 <div class="eyebrow">a collection of things left unsaid</div>
 <h1>Some thoughts<br>need somewhere to go.</h1>
@@ -105,182 +140,41 @@ footer{margin-top:55px;padding-top:18px;border-top:1px solid var(--line);text-al
   </div>
 </section>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-// 1. Replace these two values with your Supabase Project URL and publishable key.
-const SUPABASE_URL = "https://fhbygqhmpvypgzcqylfq.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_uKhrOj_krwq_bQyQ39pSQA_v6cALCBN";
-
-const configured = SUPABASE_URL.startsWith("https://") &&
-  !SUPABASE_URL.includes("PASTE_") &&
-  !SUPABASE_ANON_KEY.includes("PASTE_");
-
-const client = configured
-  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
-  : null;
-
-let view = "public";
-let publicNotes = [];
-let drafts = JSON.parse(localStorage.getItem("unsaid-thoughts-drafts") || "[]");
-const $ = id => document.getElementById(id);
-
-function esc(s) {
-  return String(s).replace(/[&<>"']/g, c => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  }[c]));
-}
-function saveDrafts() {
-  localStorage.setItem("unsaid-thoughts-drafts", JSON.stringify(drafts));
-}
-function dateLabel(value) {
-  const d = new Date(value);
-  return Number.isNaN(d.getTime()) ? "Recently" :
-    d.toLocaleDateString(undefined, {year:"numeric", month:"short", day:"numeric"});
-}
-function render() {
-  const items = view === "drafts" ? drafts : publicNotes;
-  $("listTitle").textContent = view === "drafts" ? "My drafts" : "Public notes";
-  $("count").textContent = items.length + " " + (items.length === 1 ? "NOTE" : "NOTES");
-  $("notesGrid").innerHTML = items.length ? items.map(n => `
-    <article class="note">
-      <div>
-        <div class="note-meta"><span>${view === "drafts" ? "Draft" : "Community note"}</span><span>${esc(dateLabel(n.created_at || n.created))}</span></div>
-        <p>${esc(n.text)}</p>
+<section id="afterhoursPage" class="feature-page ah-page hidden">
+  <div class="feature-top"><button class="back-link" data-page="archive">← Back to the archive</button><span class="tiny">a midnight arcade</span></div>
+  <div class="ah-hero">
+    <div class="ah-stars"></div>
+    <div class="ah-content">
+      <div class="ah-kicker">unsaid thoughts presents</div>
+      <h1 class="ah-title">After Hours</h1>
+      <p class="ah-sub">A little place between midnight and morning. Find a rhythm, listen to the quiet, and stay awhile.</p>
+      <button class="ah-btn primary" id="ahEnter">Enter the arcade · enable sound</button>
+      <span class="ah-muted" id="ahAudioState">Audio is off until you choose to start it.</span>
+    </div>
+  </div>
+  <div class="ah-grid">
+    <div class="ah-card">
+      <div class="eyebrow">play to the beat</div>
+      <h2>Midnight Rhythm</h2>
+      <p class="ah-muted">Four lanes, original synthesized backing, and simple timing feedback. Use D, F, J, K or tap the lane buttons.</p>
+      <div class="ah-controls">
+        <label for="ahSpeed">Speed</label>
+        <select id="ahSpeed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select>
+        <label for="ahDifficulty">Chart</label>
+        <select id="ahDifficulty"><option value="easy">Easy</option><option value="normal" selected>Normal</option><option value="hard">Hard</option></select>
+        <button class="ah-btn primary" id="ahStart">Start</button>
+        <button class="ah-btn" id="ahStop">Stop</button>
       </div>
-      ${view === "drafts" ? `<div class="note-actions"><button type="button" onclick="publishDraft('${String(n.id).replace(/'/g,"")}')">Publish</button><button type="button" onclick="deleteDraft('${String(n.id).replace(/'/g,"")}')">Delete</button></div>` : ""}
-    </article>`).join("") :
-    `<div class="empty">${view === "drafts" ? "No drafts saved in this browser." : "Nothing here just yet.<br>Your next thought can start here."}</div>`;
-}
-async function loadPublicNotes() {
-  if (!client) {
-    $("notesGrid").innerHTML = '<div class="empty">Connect your Supabase project to load the shared archive.</div>';
-    $("status").textContent = "Setup needed: add your Supabase URL and publishable key to this file.";
-    return;
-  }
-  const {data, error} = await client.from("notes")
-    .select("id, text, created_at")
-    .eq("published", true)
-    .order("created_at", {ascending:false})
-    .limit(200);
-  if (error) {
-    $("notesGrid").innerHTML = '<div class="empty">The archive could not be loaded. Check your Supabase table and access policies.</div>';
-    $("status").textContent = "Database error: " + error.message;
-    return;
-  }
-  publicNotes = data || [];
-  if (view === "public") render();
-  $("status").textContent = "";
-}
-async function publishText(text) {
-  if (!client) {
-    $("status").textContent = "The site is not connected yet. Add your Supabase project URL and key first.";
-    return false;
-  }
-  const {error} = await client.from("notes").insert({text, published:true});
-  if (error) {
-    $("status").textContent = "Couldn't publish: " + error.message;
-    return false;
-  }
-  $("status").textContent = "Your note is now public.";
-  await loadPublicNotes();
-  return true;
-}
-$("saveBtn").onclick = async () => {
-  const text = $("noteText").value.trim();
-  if (!text) { $("noteText").focus(); return; }
-  const btn = $("saveBtn");
-  btn.disabled = true;
-  if ($("publishCheck").checked) {
-    const ok = await publishText(text);
-    if (ok) $("noteText").value = "";
-  } else {
-    drafts.unshift({id: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())), text, created:new Date().toISOString()});
-    saveDrafts();
-    $("noteText").value = "";
-    $("status").textContent = "Draft saved in this browser only.";
-    if (view === "drafts") render();
-  }
-  btn.disabled = false;
-};
-$("clearBtn").onclick = () => { $("noteText").value = ""; $("status").textContent = ""; };
-window.publishDraft = async id => {
-  const note = drafts.find(n => n.id === id);
-  if (!note) return;
-  if (await publishText(note.text)) {
-    drafts = drafts.filter(n => n.id !== id);
-    saveDrafts();
-    if (view === "drafts") render();
-  }
-};
-window.deleteDraft = id => {
-  drafts = drafts.filter(n => n.id !== id);
-  saveDrafts();
-  render();
-};
-document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
-  view = b.dataset.view;
-  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
-  render();
-});
-render();
-loadPublicNotes();
-
-
-// Separate experiences opened from the header's three-dot menu.
-const menuButton = $('menuButton'), menuPop = $('menuPop');
-function showPage(page) {
-  $('xoxoPage').classList.toggle('hidden', page !== 'xoxo');
-  $('skyPage').classList.toggle('hidden', page !== 'sky');
-  document.querySelector('.hero').classList.toggle('hidden', page !== 'archive');
-  document.querySelector('.tabs').classList.toggle('hidden', page !== 'archive');
-  $('editor').classList.toggle('hidden', page !== 'archive');
-  $('listTitle').parentElement.classList.toggle('hidden', page !== 'archive');
-  $('notesGrid').classList.toggle('hidden', page !== 'archive');
-  document.querySelector('footer').classList.toggle('hidden', page !== 'archive');
-  menuPop.classList.add('hidden'); menuButton.setAttribute('aria-expanded','false');
-  if (page === 'sky') drawSky();
-}
-menuButton.addEventListener('click', () => {menuPop.classList.toggle('hidden');menuButton.setAttribute('aria-expanded',String(!menuPop.classList.contains('hidden')));});
-menuPop.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
-document.querySelectorAll('[data-page="archive"]').forEach(b=>b.addEventListener('click',()=>showPage('archive')));
-document.addEventListener('click',e=>{if(!e.target.closest('.menu-wrap'))menuPop.classList.add('hidden');});
-
-// XOXO: local two-player mode and a minimax-backed bot.
-let board = Array(9).fill(''), turn='X', gameOver=false, human='X';
-const winLines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
-function winner(b){for(const line of winLines){const [a,c,d]=line;if(b[a]&&b[a]===b[c]&&b[a]===b[d])return {mark:b[a],line};}return b.every(Boolean)?{mark:'draw',line:[]}:null;}
-function minimax(b, maximizing, depth=0){const result=winner(b);if(result)return result.mark==='O'?10-depth:result.mark==='X'?depth-10:0;let best=maximizing?-Infinity:Infinity;for(let i=0;i<9;i++)if(!b[i]){b[i]=maximizing?'O':'X';const score=minimax(b,!maximizing,depth+1);b[i]='';best=maximizing?Math.max(best,score):Math.min(best,score);}return best;}
-function botMove(){const empty=board.map((v,i)=>v?null:i).filter(v=>v!==null);if(!empty.length)return;const level=$('difficulty').value;let choice;if(level==='easy'&&Math.random()<.65){choice=empty[Math.floor(Math.random()*empty.length)];}else if(level==='medium'&&Math.random()<.28){choice=empty[Math.floor(Math.random()*empty.length)];}else{let best=-Infinity;for(const i of empty){board[i]='O';const score=minimax(board,false);board[i]='';if(score>best){best=score;choice=i;}}}board[choice]='O';turn='X';renderGame();}
-function renderGame(){const result=winner(board);$('gameBoard').innerHTML=board.map((v,i)=>`<button class="game-cell ${v==='O'?'o':''} ${result&&result.line.includes(i)?'win':''}" data-cell="${i}" aria-label="Square ${i+1}${v?', '+v:''}" ${v||gameOver?'disabled':''}>${v}</button>`).join('');$('gameBoard').querySelectorAll('[data-cell]').forEach(b=>b.addEventListener('click',()=>playCell(Number(b.dataset.cell))));if(result){gameOver=true;$('gameStatus').textContent=result.mark==='draw'?'It’s a draw.':result.mark==='X'?'X wins.':'O wins.';}else{$('gameStatus').textContent=`${turn}’s turn${$('gameMode').value==='bot'&&turn==='O'?' · thinking…':''}`;}}
-function playCell(i){if(board[i]||gameOver)return;board[i]=turn;const result=winner(board);if(result){renderGame();return;}if($('gameMode').value==='local'){turn=turn==='X'?'O':'X';renderGame();}else{turn='O';renderGame();setTimeout(()=>{if(!gameOver)botMove();},320);}}
-function resetGame(){board=Array(9).fill('');turn='X';gameOver=false;$('gameHint').textContent=$('gameMode').value==='bot'?'You are X · bot is O':'Player 1 is X · Player 2 is O';$('difficulty').disabled=$('gameMode').value==='local';renderGame();}
-$('newGame').addEventListener('click',resetGame);$('gameMode').addEventListener('change',resetGame);$('difficulty').addEventListener('change',resetGame);resetGame();
-
-// Real-star sky chart: catalogue positions (right ascension/declination),
-// projected for Caloocan/Metro Manila using local sidereal time and altitude.
-const SKY_LAT=14.65, SKY_LON=120.98;
-const stars=[
- ['Sirius','Canis Major',6.752,-16.72, -1.46],['Canopus','Carina',6.399,-52.70,-0.74],['Arcturus','Boötes',14.261,19.18,-0.05],['Vega','Lyra',18.616,38.78,0.03],['Capella','Auriga',5.278,45.998,0.08],['Rigel','Orion',5.242,-8.20,0.13],['Procyon','Canis Minor',7.655,5.22,0.34],['Betelgeuse','Orion',5.919,7.41,0.42],['Achernar','Eridanus',1.629,-57.24,0.46],['Hadar','Centaurus',14.064,-60.37,0.61],['Altair','Aquila',19.846,8.87,0.77],['Acrux','Crux',12.443,-63.10,0.76],['Aldebaran','Taurus',4.599,16.51,0.85],['Antares','Scorpius',16.490,-26.43,1.06],['Spica','Virgo',13.420,-11.16,0.98],['Pollux','Gemini',7.755,28.03,1.14],['Fomalhaut','Piscis Austrinus',22.961,-29.62,1.16],['Deneb','Cygnus',20.690,45.28,1.25],['Regulus','Leo',10.139,11.97,1.35],['Castor','Gemini',7.576,31.89,1.58],['Shaula','Scorpius',17.560,-37.10,1.62],['Gacrux','Crux',12.519,-57.11,1.63],['Bellatrix','Orion',5.419,6.35,1.64],['Elnath','Taurus',5.438,28.61,1.65],['Miaplacidus','Carina',9.220,-69.72,1.67],['Alnilam','Orion',5.603,-1.20,1.69],['Alnitak','Orion',5.679,-1.94,1.74],['Mintaka','Orion',5.533,-0.30,2.23],['Dubhe','Ursa Major',11.062,61.75,1.79],['Merak','Ursa Major',11.031,56.38,2.37],['Phecda','Ursa Major',11.897,53.69,2.44],['Megrez','Ursa Major',12.257,57.03,3.3],['Alioth','Ursa Major',12.900,55.96,1.77],['Mizar','Ursa Major',13.399,54.93,2.23],['Alkaid','Ursa Major',13.792,49.31,1.86],['Schedar','Cassiopeia',0.675,56.54,2.24],['Caph','Cassiopeia',0.153,59.15,2.27],['Gamma Cas','Cassiopeia',0.945,60.72,2.47],['Ruchbah','Cassiopeia',1.430,60.24,2.68],['Segin','Cassiopeia',1.907,63.67,3.37],['Polaris','Ursa Minor',2.530,89.26,1.98],['Kochab','Ursa Minor',14.845,74.16,2.08],['Pherkad','Ursa Minor',15.345,71.83,3.05],['Alphecca','Corona Borealis',15.578,26.71,2.23],['Rasalhague','Ophiuchus',17.582,12.56,2.08],['Kaus Australis','Sagittarius',18.402,-34.38,1.79],['Nunki','Sagittarius',18.921,-26.30,2.02],['Algenib','Pegasus',0.220,15.18,2.83],['Markab','Pegasus',23.079,15.21,2.49],['Scheat','Pegasus',23.063,28.08,2.42],['Enif','Pegasus',21.736,9.88,2.39]
-];
-const constellationLines={Orion:[['Betelgeuse','Bellatrix'],['Bellatrix','Mintaka'],['Mintaka','Alnilam'],['Alnilam','Alnitak'],['Alnitak','Rigel'],['Betelgeuse','Alnilam'],['Bellatrix','Rigel']], 'Ursa Major':[['Dubhe','Merak'],['Merak','Phecda'],['Phecda','Megrez'],['Megrez','Alioth'],['Alioth','Mizar'],['Mizar','Alkaid']],Cassiopeia:[['Schedar','Caph'],['Caph','Gamma Cas'],['Gamma Cas','Ruchbah'],['Ruchbah','Segin']],Scorpius:[['Antares','Shaula'],['Shaula','Kaus Australis']],Gemini:[['Castor','Pollux']],Crux:[['Acrux','Gacrux']],Pegasus:[['Markab','Scheat'],['Scheat','Algenib']]};
-let showSkyLines=true,showSkyLabels=true,patternMode=false,patternStars=[],savedPattern=null,skyPoints=[];
-function localDateValue(d){const pad=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;}
-$('skyDate').value=localDateValue(new Date());
-function julianDate(d){return d.getTime()/86400000+2440587.5;}
-function skyPosition(star,date){const jd=julianDate(date),T=(jd-2451545)/36525;let gmst=280.46061837+360.98564736629*(jd-2451545)+.000387933*T*T-T*T*T/38710000;let lst=((gmst+SKY_LON)%360+360)%360*Math.PI/180;const ra=star[2]*15*Math.PI/180,dec=star[3]*Math.PI/180,lat=SKY_LAT*Math.PI/180,H=lst-ra;const sinAlt=Math.sin(dec)*Math.sin(lat)+Math.cos(dec)*Math.cos(lat)*Math.cos(H);const alt=Math.asin(Math.max(-1,Math.min(1,sinAlt)));const az=Math.atan2(-Math.sin(H)*Math.cos(dec),Math.sin(dec)*Math.cos(lat)-Math.cos(dec)*Math.sin(lat)*Math.cos(H));return {alt:alt*180/Math.PI,az:(az*180/Math.PI+360)%360};}
-function drawSky(){const canvas=$('skyCanvas');if(!canvas||$('skyPage').classList.contains('hidden'))return;const rect=canvas.getBoundingClientRect(),w=Math.max(320,rect.width),h=Math.max(320,rect.height),dpr=Math.min(devicePixelRatio||1,2);canvas.width=w*dpr;canvas.height=h*dpr;const c=canvas.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);const g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,'#080e1c');g.addColorStop(.55,'#101a2b');g.addColorStop(1,'#171a2a');c.fillStyle=g;c.fillRect(0,0,w,h);let seed=246813;function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;}for(let i=0;i<230;i++){const x=rnd()*w,y=rnd()*h,r=.35+rnd()*1.05;c.fillStyle=`rgba(190,207,240,${.18+rnd()*.5})`;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();}
- const date=new Date($('skyDate').value||new Date());const cx=w/2,cy=h*.56,R=Math.min(w*.44,h*.46);c.strokeStyle='rgba(120,145,190,.17)';c.lineWidth=1;for(let a=0;a<360;a+=45){const q=a*Math.PI/180;c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+Math.sin(q)*R,cy-Math.cos(q)*R);c.stroke();}c.beginPath();c.arc(cx,cy,R,0,Math.PI*2);c.strokeStyle='rgba(120,145,190,.22)';c.stroke();c.fillStyle='rgba(160,180,220,.55)';c.font='10px Arial';c.fillText('N',cx-4,cy-R-8);c.fillText('E',cx+R+7,cy+3);c.fillText('S',cx-3,cy+R+14);c.fillText('W',cx-R-17,cy+3);
- skyPoints=[];const map={};for(const st of stars){const pos=skyPosition(st,date);if(pos.alt<=3)continue;const rr=(90-pos.alt)/90;const angle=pos.az*Math.PI/180;const x=cx+Math.sin(angle)*rr*R,y=cy-Math.cos(angle)*rr*R;const size=Math.max(.8,Math.min(3.4,3.2-(st[4]+1.5)*.65));const pt={star:st,x,y,size,alt:pos.alt,az:pos.az};skyPoints.push(pt);map[st[0]]=pt;}
- if(showSkyLines){c.strokeStyle='rgba(139,164,211,.55)';c.lineWidth=1.15;for(const group in constellationLines)for(const [a,b] of constellationLines[group])if(map[a]&&map[b]){c.beginPath();c.moveTo(map[a].x,map[a].y);c.lineTo(map[b].x,map[b].y);c.stroke();}}
- for(const pt of skyPoints){c.beginPath();c.fillStyle=pt.star[4]<1?'#f4edcf':'#d7e1ff';c.shadowColor='#b6cbff';c.shadowBlur=pt.star[4]<1?9:3;c.arc(pt.x,pt.y,pt.size,0,Math.PI*2);c.fill();c.shadowBlur=0;if(showSkyLabels&&pt.star[4]<1.9){c.fillStyle='rgba(220,229,248,.85)';c.font='10px Arial';c.fillText(pt.star[0],pt.x+6,pt.y-5);}}
- if(savedPattern&&savedPattern.points.length>1){c.strokeStyle='#d3aabb';c.lineWidth=1.6;c.beginPath();savedPattern.points.forEach((name,i)=>{const pt=map[name];if(pt){if(i===0)c.moveTo(pt.x,pt.y);else c.lineTo(pt.x,pt.y);}});c.stroke();}
- if(patternMode&&patternStars.length>1){c.strokeStyle='#e4b9ce';c.lineWidth=2;c.beginPath();patternStars.forEach((name,i)=>{const pt=map[name];if(pt){if(i===0)c.moveTo(pt.x,pt.y);else c.lineTo(pt.x,pt.y);}});c.stroke();}
- $('skyLocation').textContent=`Approx. ${SKY_LAT.toFixed(2)}° N, ${SKY_LON.toFixed(2)}° E · Philippines`;}
-function canvasPoint(e){const r=$('skyCanvas').getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top};}
-$('skyCanvas').addEventListener('click',e=>{const p=canvasPoint(e);let best=null,dist=18;for(const pt of skyPoints){const d=Math.hypot(pt.x-p.x,pt.y-p.y);if(d<dist){dist=d;best=pt;}}if(!best)return;const st=best.star;if(patternMode){if(!patternStars.includes(st[0]))patternStars.push(st[0]);$('patternStatus').textContent=`${patternStars.length} star${patternStars.length===1?'':'s'} selected`;drawSky();}else{$('skyInfo').textContent=`${st[0]} · ${st[1]} · apparent altitude ${best.alt.toFixed(1)}° · magnitude ${st[4]}`;}});
-$('skyDate').addEventListener('change',drawSky);$('skyNow').addEventListener('click',()=>{$('skyDate').value=localDateValue(new Date());drawSky();});$('toggleLines').addEventListener('click',()=>{showSkyLines=!showSkyLines;$('toggleLines').textContent=showSkyLines?'Hide constellation lines':'Show constellation lines';drawSky();});$('toggleLabels').addEventListener('click',()=>{showSkyLabels=!showSkyLabels;$('toggleLabels').textContent=showSkyLabels?'Hide labels':'Show labels';drawSky();});$('createConstellation').addEventListener('click',()=>{$('personalMaker').classList.remove('hidden');patternMode=true;patternStars=[];$('patternStatus').textContent='Tap stars in the chart to connect them.';});$('cancelPattern').addEventListener('click',()=>{patternMode=false;patternStars=[];$('personalMaker').classList.add('hidden');drawSky();});$('savePattern').addEventListener('click',()=>{const name=$('patternName').value.trim();if(!name||patternStars.length<2){$('patternStatus').textContent='Add a name and select at least two stars.';return;}savedPattern={name,points:[...patternStars]};patternMode=false;patternStars=[];$('personalMaker').classList.add('hidden');$('skyInfo').textContent=`Your pattern “${name}” is shown on this device for this session.`;drawSky();});
-window.addEventListener('resize',()=>{if(!$('skyPage').classList.contains('hidden'))drawSky();});
-
-</script>
-</body>
-</html>
+      <div class="ah-lanes" id="ahLanes" aria-label="Four lane rhythm game">
+        <div class="ah-lane"></div><div class="ah-lane"></div><div class="ah-lane"></div><div class="ah-lane"></div>
+        <div class="ah-hitline"></div>
+      </div>
+      <div class="ah-keys"><button class="ah-key" data-ah-lane="0">D</button><button class="ah-key" data-ah-lane="1">F</button><button class="ah-key" data-ah-lane="2">J</button><button class="ah-key" data-ah-lane="3">K</button></div>
+      <div class="ah-score"><span>Score: <b id="ahScore">0</b></span><span>Combo: <b id="ahCombo">0</b></span><span>Accuracy: <b id="ahAccuracy">—</b></span></div>
+      <div class="ah-status" id="ahStatus" aria-live="polite">Ready when you are.</div>
+    </div>
+    <div class="ah-card">
+      <div class="eyebrow">listen to the quiet</div>
+      <h2>Sound settings</h2>
+      <p class="ah-muted">Original sounds are generated in your browser. No music files or external audio services are required.</p>
+      <div class="ah-audio-row"><label for="ahMaster">
